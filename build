@@ -1,0 +1,1 @@
+GONDOLIN_GUEST_SRC=./gondolin/guest gondolin build --config build-config.json --output ./assets
